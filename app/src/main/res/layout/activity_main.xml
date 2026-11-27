@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#101722">
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="24dp">
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="eFootball Auto Reward"
+            android:textColor="#FFFFFF"
+            android:textSize="25sp"
+            android:textStyle="bold"
+            android:gravity="center"
+            android:paddingBottom="12dp"/>
+        <TextView
+            android:id="@+id/status"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="الخدمة غير مفعّلة"
+            android:textColor="#FACC15"
+            android:textSize="18sp"
+            android:gravity="center"
+            android:padding="16dp"/>
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="الأرقام المستهدفة: 1,000 • 3,000 • 5,000\nيبحث عن نافذة المكافأة وزر OK/موافق."
+            android:textColor="#D1D5DB"
+            android:textSize="16sp"
+            android:gravity="center"
+            android:padding="12dp"/>
+        <Button
+            android:id="@+id/accessibility"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="فتح إعدادات إمكانية الوصول"/>
+        <Button
+            android:id="@+id/check"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="تحديث حالة الخدمة"/>
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="ملاحظة: قد لا يعمل إذا كانت اللعبة تعرض المكافأة كصورة غير قابلة للقراءة. فعّل الخدمة يدوياً من إعدادات أندرويد."
+            android:textColor="#9CA3AF"
+            android:textSize="13sp"
+            android:paddingTop="20dp"/>
+    </LinearLayout>
+</ScrollView>

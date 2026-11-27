@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">eFootball Auto Reward</string>
+    <string name="accessibility_description">Detects visible 1,000, 3,000 or 5,000 reward dialogs and taps their OK button.</string>
+</resources>
